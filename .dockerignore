@@ -8,3 +8,10 @@ README.md
 .vscode
 .idea
 *.md
+
+# Security and build exclusions
+.env.*
+**/.env
+**/.env.*
+coverage
+*.log
